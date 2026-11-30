@@ -93,5 +93,5 @@ Cards:
 
 HeartbeatMonitor:
   Enable: True
-  WebsiteURL: https://uptime.betterstack.com/api/v1/heartbeat/ZpXDQqMPf5Rs65nurxgYDVKQ
+  WebsiteURL: https://sydneyapp.desmana-eagle.ts.net:8444/ping/dxtpntnko7fudiehq7rjug/spello-water-info
   HeartbeatTimeout: 5    

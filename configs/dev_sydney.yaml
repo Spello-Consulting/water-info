@@ -90,5 +90,5 @@ Cards:
 
 HeartbeatMonitor:
   Enable: False
-  WebsiteURL: 
+  WebsiteURL: https://sydneyapp.desmana-eagle.ts.net:8444/ping/dxtpntnko7fudiehq7rjug/development-testing
   HeartbeatTimeout: 5
